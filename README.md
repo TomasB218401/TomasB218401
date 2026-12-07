@@ -8,7 +8,7 @@
 ### 🚀 Sobre mí
 * 🌱 Actualmente estoy cursando la universidad y profundizando en arquitectura de software y desarrollo de sistemas.
 * 💻 Me enfoco principalmente en **Backend Engineering**, automatización, desarrollo de APIs y compilación de proyectos complejos desde el código fuente.
-* 🛠️ Tecnologías que utilizo habitualmente: **Python, C#, C++, JavaScript, SQL Server, Git y Linux**.
+* 🛠️ Tecnologías que utilizo habitualmente: **Python, JavaScript, SQL , Git y Linux**.
 
 ---
 
