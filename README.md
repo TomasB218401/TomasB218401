@@ -35,5 +35,7 @@
 ### 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TomasB218401&show_icons=true&theme=radical" alt="GitHub Stats"/>
+  <a href="#-">
+    <img src="https://skillicons.dev/icons?i=python,js,sqlserver,git,github,linux,postgres" alt="Tech Stack"/>
+  </a>
 </p>
