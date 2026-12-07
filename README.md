@@ -27,7 +27,7 @@
 ### 🛠️ Stack Tecnológico
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,sqlserver,git,github,linux" alt="Tech Stack"/>
+  <img src="https://skillicons.dev/icons?i=python,js,sqlserver,git,github,linux,postgres" alt="Tech Stack"/>
 </p>
 
 ---
