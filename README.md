@@ -1,26 +1,31 @@
 <div align="center">
   <h1>¡Hola, soy Tomás! 👋</h1>
-  <p>Estudiante de la Tecnicatura Universitaria en Programación (UNaB) y apasionado por el desarrollo backend, los sistemas y la resolución de problemas lógicos.</p>
+  <p>Estudiante de la Tecnicatura Universitaria en Programación (UNaB) enfocado en el desarrollo Backend, programación Web y el diseño de sistemas eficientes.</p>
 </div>
 
 ---
 
 ### 🚀 Sobre mí
-* 🌱 Actualmente estoy cursando la universidad y profundizando en arquitectura de software y desarrollo de sistemas.
-* 💻 Me enfoco principalmente en **Backend Engineering**, automatización, desarrollo de APIs y compilación de proyectos complejos desde el código fuente.
-* 🛠️ Tecnologías que utilizo habitualmente: **Python, JavaScript, SQL , Git y Linux**.
+- 🌱 Actualmente estoy cursando la universidad y profundizando en arquitectura de software, estructuras de datos y desarrollo de aplicaciones web.
+- 💻 Me especializo en **Desarrollo Backend**, construcción de APIs, gestión de bases de datos relacionales y desarrollo web integral.
+- 🤝 Acostumbrado al trabajo colaborativo mediante metodologías ágiles, control de versiones y organización de proyectos.
+- 🛠️ Tecnologías principales: **Python, JavaScript, SQL, HTML/CSS, Git y GitHub**.
 
 ---
 
-### 💡 Competencias Técnicas y Nuevos Desafíos (C++ & Sistemas)
-* **Refactorización de Código Legado y C++ Avanzado:**
-  * Adaptación y modernización de bases de código maduras para asegurar su compatibilidad con los estándares actuales del lenguaje.
-  * Migración de componentes asíncronos y de red en librerías complejas (como la transición de constructores y contextos en Boost Asio).
-* **Gestión de Dependencias y Entornos de Compilación (vcpkg / MSVC):**
-  * Instalación, configuración y resolución de dependencias nativas de terceros de alto rendimiento (`Boost`, `fmt`, `Crypto++`, `Boost Lockfree`).
-  * Administración avanzada de propiedades en Visual Studio, manejo de directivas de preprocesador y codificación estricta en UTF-8.
-* **Debugging y Resolución de Errores de Enlace (Linker & Compiler):**
-  * Diagnóstico profundo de trazas de compilación, resolución de conflictos de plantillas y adaptación de firmas de funciones obsoletas.
+### 💡 Competencias Técnicas y Enfoque
+- **Desarrollo Backend con Python:**
+  - Diseño de lógica de negocio, scripting, automatización de tareas y desarrollo de servicios y APIs RESTful.
+  - Aplicación de Programación Orientada a Objetos (POO), manejo de estructuras de datos y persistencia de información.
+- **Desarrollo Web (Frontend & Backend):**
+  - Creación de interfaces web dinámicas y responsivas utilizando **JavaScript**, **HTML5** y **CSS3**.
+  - Integración fluida entre el cliente y el servidor para ofrecer aplicaciones web completas y funcionales.
+- **Bases de Datos y SQL:**
+  - Diseño, modelado y normalización de bases de datos relacionales.
+  - Escritura de consultas complejas, manejo de transacciones y optimización de datos en motores SQL (**SQL Server**, **MySQL**, **PostgreSQL**).
+- **Control de Versiones y Gestión de Proyectos:**
+  - Flujo de trabajo profesional con **Git** y **GitHub** (manejo de ramas, *Pull Requests*, resolución de conflictos y revisión de código).
+  - Planificación, seguimiento de tareas y organización de flujos de trabajo en equipo mediante **Trello** (tableros Kanban).
 
 ---
 
@@ -28,6 +33,6 @@
 
 <p align="center">
   <a href="#-">
-    <img src="https://skillicons.dev/icons?i=python,js,sqlserver,git,github,linux,postgres" alt="Tech Stack"/>
+    <img src="https://skillicons.dev/icons?i=python,js,html,css,mysql,postgres,git,github" alt="Tech Stack"/>
   </a>
 </p>
