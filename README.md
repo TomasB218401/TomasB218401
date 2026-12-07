@@ -27,14 +27,6 @@
 ### 🛠️ Stack Tecnológico
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,sqlserver,git,github,linux,postgres" alt="Tech Stack"/>
-</p>
-
----
-
-### 📊 Estadísticas de GitHub
-
-<p align="center">
   <a href="#-">
     <img src="https://skillicons.dev/icons?i=python,js,sqlserver,git,github,linux,postgres" alt="Tech Stack"/>
   </a>
